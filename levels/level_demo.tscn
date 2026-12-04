@@ -798,7 +798,7 @@ up_time = 0.1
 position = Vector2(13833, 83)
 travel_distance = 50.0
 down_time = 2.0
-up_time = 15.0
+up_time = 18.0
 
 [node name="Pulley6" parent="PlayZone/Pulleys" index="5" unique_id=734890866 instance=ExtResource("9_db0ep")]
 position = Vector2(13923, 47)
@@ -810,7 +810,7 @@ up_time = 22.0
 position = Vector2(14013, 137)
 travel_distance = 20.0
 down_time = 1.0
-up_time = 3.0
+up_time = 4.5
 
 [node name="Pulley8" parent="PlayZone/Pulleys" index="7" unique_id=1566011714 instance=ExtResource("9_db0ep")]
 position = Vector2(22140, 48)
