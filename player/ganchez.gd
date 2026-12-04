@@ -249,4 +249,4 @@ func _update_camera_offset(delta: float) -> void:
 	var mouse_from_center := get_viewport().get_mouse_position() - screen_center
 	if Settings.camera_follows_mouse:
 		target_offset += (mouse_from_center * CAMERA_LOOK_FACTOR).limit_length(CAMERA_LOOK_MAX)
-		camera_2d.offset = camera_2d.offset.move_toward(target_offset, CAMERA_LOOK_SPEED * delta)
+	camera_2d.offset = camera_2d.offset.move_toward(target_offset, CAMERA_LOOK_SPEED * delta)
