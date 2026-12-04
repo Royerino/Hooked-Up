@@ -38,7 +38,7 @@ mouse_cursor/custom_image="uid://bbxg0kysakl55"
 
 [global_group]
 
-restartable="All nodes within this group must implement a public restart() method that defines its behaviour when it's restarted"
+restartable="Nodos que vuelven a su estado inicial cuando el jugador reaparece. Deben implementar un método público restart()"
 
 [gui]
 
