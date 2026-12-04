@@ -53,3 +53,7 @@ func _update_rail() -> Vector2:
 		destination.x = travel_distance
 	rail.points = PackedVector2Array([Vector2.ZERO, destination])
 	return destination
+
+
+func restart() -> void:
+	animation_player.seek(0.0, true)

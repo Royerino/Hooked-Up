@@ -36,6 +36,10 @@ window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 mouse_cursor/custom_image="uid://bbxg0kysakl55"
 
+[global_group]
+
+restartable="All nodes within this group must implement a public restart() method that defines its behaviour when it's restarted"
+
 [gui]
 
 theme/custom_font="uid://lyobgd72spc8"

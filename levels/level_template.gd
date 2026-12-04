@@ -40,6 +40,7 @@ func _restart_level() -> void:
 
 func _place_player() -> void:
 	player.respawn_at(respawn_point.global_position)
+	get_tree().call_group("restartable", "restart")
 
 
 func _kill_player() -> void:
