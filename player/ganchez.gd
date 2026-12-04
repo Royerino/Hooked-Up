@@ -221,6 +221,8 @@ func _reel_rope(delta: float) -> void:
 	var rope_max_limit := maxf(grappling_hook.ROPE_MAX_LENGTH, rope_length)
 	var rope_min_limit := minf(grappling_hook.ROPE_MIN_LENGTH, rope_length)
 	rope_length = clampf(new_rope_length, rope_min_limit, rope_max_limit)
+	var real_distance := global_position.distance_to(hook_pos)
+	rope_length = maxf(rope_length, real_distance - grappling_hook.ROPE_REEL_SPEED * delta)
 	if rope_input != 0 and previous_length != rope_length:
 		if !reel_sound.playing:
 			reel_sound.play()
