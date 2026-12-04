@@ -14,9 +14,9 @@ El juego está hecho con [Godot 4.7](https://godotengine.org/), utilizando GDScr
 
 _Hooked Up_ es mi Trabajo de Fin de Grado en la [Universitat Oberta de Catalunya (UOC)](https://www.uoc.edu/). Soy Yerai Rodríguez Gonzalez, desarrollador de _software_ y un gran amante de los videojuegos. Después de una vida entera al otro lado de la pantalla, ha llegado la hora de cruzarla y cumplir un sueño: diseñar y desarrollar mi propio videojuego.
 
-## Estado actual: Alpha (v0.2.0)
+## Estado actual: Gold Master (v1.0.0)
 
-La alpha es una demo de un único nivel, con las mecánicas prácticamente definitivas y pensada para jugarse sin explicaciones previas. Incluye:
+La versión 1.0.0 es una demo de un único nivel, con las mecánicas definitivas y pensada para jugarse sin explicaciones previas. Incluye:
 
 - Un nivel completo que enseña cada mecánica paso a paso, con carteles de controles integrados en el escenario, y termina en una carrera contrarreloj.
 - Balanceo entre ganchos, cuerda regulable (recoger y soltar) y salto con un pequeño margen de tolerancia al caer de un borde.
@@ -26,9 +26,11 @@ La alpha es una demo de un único nivel, con las mecánicas prácticamente defin
 - Música original, efectos de sonido y partículas.
 - Menú principal, menú de pausa, opciones (volumen de música y efectos, cámara que sigue al ratón) y pantalla final.
 
-La historia aún no está en el juego: llegará en fases posteriores.
+Respecto a la [alpha (v0.2.0)](../../releases/tag/v0.2.0), esta versión incorpora los cambios del último playtest: un control más preciso en el suelo y en el aire, más margen para saltar desde los bordes y para acertar a los ganchos, el gancho apuntado se ilumina, más tiempo en las compuertas, un primer tramo más suave, plataformas que se reinician al reaparecer y la corrección de varios errores del gancho y las compuertas.
 
-La versión anterior, el [prototipo 1 (v0.1.0)](../../releases/tag/v0.1.0), servía para evaluar si balancearse con el gancho resultaba divertido.
+La historia aún no está en el juego: queda como línea futura.
+
+La primera versión, el [prototipo 1 (v0.1.0)](../../releases/tag/v0.1.0), servía para evaluar si balancearse con el gancho resultaba divertido.
 
 ## Cómo jugar
 
@@ -41,13 +43,13 @@ El juego se juega con teclado y ratón (no hay soporte de mando).
 | Acción | Control |
 |---|---|
 | Moverse | A / D o flechas izquierda / derecha |
-| Saltar | Espacio o flecha arriba |
+| Saltar | Espacio, W o flecha arriba (no se puede saltar estando enganchado) |
 | Gancho | Botón izquierdo del ratón (mantener pulsado para seguir enganchado) |
 | Recoger / soltar cuerda | W / S (estando enganchado) |
 | Volver a la última bandera | R |
 | Pausa | Esc |
 
-El gancho se consigue poco después de empezar el nivel. Se lanza hacia donde apunta el ratón, tiene un alcance limitado y solo se engancha a los ganchos del escenario. La mirilla cambia de aspecto para indicar si el objetivo se puede enganchar.
+El gancho se consigue poco después de empezar el nivel. Se lanza hacia donde apunta el ratón, tiene un alcance limitado y solo se engancha a los ganchos del escenario. La mirilla cambia de aspecto para indicar si el objetivo se puede enganchar, y el gancho al que apuntas se ilumina.
 
 ## Créditos
 
