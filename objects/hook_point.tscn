@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://didnartokjq3a" path="res://objects/hook_point.gd" id="1_ujc7u"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_yytfi"]
-radius = 16.0
+radius = 22.0
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6hla8"]
 atlas = ExtResource("1_slkv1")
