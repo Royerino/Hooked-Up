@@ -831,39 +831,39 @@ tick_attenuation = 0.3
 [node name="MovingPlatform" parent="PlayZone/MovingPlatforms" index="0" unique_id=1469679414 instance=ExtResource("11_kpeon")]
 position = Vector2(14674, 262)
 travel_distance = 420.0
+duration = 2.2
 
 [node name="MovingPlatform2" parent="PlayZone/MovingPlatforms" index="1" unique_id=30727423 instance=ExtResource("11_kpeon")]
 position = Vector2(15508, 288)
 travel_distance = 300.0
-duration = 1.0
 
 [node name="MovingPlatform3" parent="PlayZone/MovingPlatforms" index="2" unique_id=321380531 instance=ExtResource("11_kpeon")]
 position = Vector2(15872, 346)
 travel_distance = -240.0
 move_vertical = true
-duration = 0.8
+duration = 1.2
 
 [node name="MovingPlatform4" parent="PlayZone/MovingPlatforms" index="3" unique_id=1076047768 instance=ExtResource("11_kpeon")]
 position = Vector2(16130, 66)
 travel_distance = 300.0
-duration = 1.2
+duration = 1.8
 
 [node name="MovingPlatform5" parent="PlayZone/MovingPlatforms" index="4" unique_id=773095470 instance=ExtResource("11_kpeon")]
 position = Vector2(16557, 551)
 travel_distance = -450.0
 move_vertical = true
-duration = 1.4
+duration = 2.1
 
 [node name="MovingPlatform6" parent="PlayZone/MovingPlatforms" index="5" unique_id=506707142 instance=ExtResource("11_kpeon")]
 position = Vector2(17024, 555)
 travel_distance = -450.0
 move_vertical = true
-duration = 1.2
+duration = 1.8
 
 [node name="MovingPlatform7" parent="PlayZone/MovingPlatforms" index="6" unique_id=737977260 instance=ExtResource("11_kpeon")]
 position = Vector2(17152, 192)
 travel_distance = 400.0
-duration = 1.4
+duration = 2.1
 
 [node name="MovingPlatform8" parent="PlayZone/MovingPlatforms" index="7" unique_id=1292402049 instance=ExtResource("11_kpeon")]
 position = Vector2(22016, 155)
