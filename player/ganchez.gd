@@ -68,7 +68,7 @@ func _physics_process(delta: float) -> void:
 		coyote_timer -= delta
 
 	# Gestión de salto.
-	if Input.is_action_just_pressed("jump") and coyote_timer > 0:
+	if Input.is_action_just_pressed("jump") and coyote_timer > 0 and not is_hooked:
 		velocity.y = JUMP_VELOCITY
 		coyote_timer = 0
 		jump_sound.play()

@@ -954,7 +954,7 @@ icons = Array[Texture2D]([ExtResource("14_ndrjj"), ExtResource("15_jstaq")])
 [node name="Saltar" parent="PlayZone/TutorialSigns" index="1" unique_id=1076041654 instance=ExtResource("13_4aig2")]
 position = Vector2(329, 191)
 text = "Saltar"
-icons = Array[Texture2D]([ExtResource("18_ndrjj")])
+icons = Array[Texture2D]([ExtResource("18_ndrjj"), ExtResource("18_jstaq")])
 
 [node name="Gancho" parent="PlayZone/TutorialSigns" index="2" unique_id=183874436 instance=ExtResource("13_4aig2")]
 position = Vector2(2278, -29)
