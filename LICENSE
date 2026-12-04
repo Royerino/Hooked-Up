@@ -1,0 +1,60 @@
+Hooked Up
+Copyright (c) 2026 Yerai Rodríguez Gonzalez
+
+Este repositorio contiene tres tipos de contenido, cada uno con su propia licencia.
+
+
+1. CÓDIGO: licencia MIT
+
+Se aplica al código fuente del juego: los scripts de GDScript (archivos .gd)
+y los archivos de configuración del proyecto de Godot.
+
+El texto de la licencia MIT, en su versión original en inglés:
+
+    MIT License
+
+    Copyright (c) 2026 Yerai Rodríguez Gonzalez
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
+
+
+2. CONTENIDO PROPIO: licencia Creative Commons Reconocimiento-NoComercial 4.0
+   Internacional (CC BY-NC 4.0)
+
+Se aplica al contenido creativo propio del juego: el personaje del Dr. Gánchez
+y sus animaciones, el arma y el gancho, el cursor, los raíles, las placas de
+los carteles y botones, el icono, el logo, la música, el diseño de los niveles
+y los textos del juego.
+
+Puedes compartir y adaptar este contenido siempre que cites al autor y no lo
+uses con fines comerciales. Texto completo de la licencia:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode.es
+
+
+3. RECURSOS DE TERCEROS: no cubiertos por este archivo
+
+Los recursos de terceros (tilesets, fondos, iconos, fuente, texturas y efectos
+de sonido) no están cubiertos por ninguna de las licencias anteriores. Cada uno
+conserva la licencia de su autor, indicada en CREDITS.md.
+
+En particular, el tileset "Free Industrial Zone Tileset Pixel Art" de CraftPix
+(y la versión reescalada que se incluye en el juego) se distribuye solo como
+parte del juego: su licencia no permite redistribuir los archivos de arte por
+separado ni usarlos para entrenar o desarrollar sistemas de inteligencia
+artificial. Consulta https://craftpix.net/file-licenses/ antes de reutilizarlo.
