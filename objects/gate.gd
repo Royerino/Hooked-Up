@@ -21,6 +21,9 @@ func _physics_process(_delta: float) -> void:
 	
 	if pending > 0 and collided:
 		pulley.jammed = true
+		# Si ya está metida en el jugador, sube 1 px para que pueda salir.
+		if animatable_body.test_move(animatable_body.global_transform, Vector2.ZERO):
+			animatable_body.position.y -= 1.0
 	else:
 		animatable_body.position.y = target_y
 		pulley.jammed = false
