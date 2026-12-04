@@ -822,7 +822,7 @@ up_time = 3.5
 position = Vector2(22824, 120)
 travel_distance = 120.0
 down_time = 2.0
-up_time = 55.0
+up_time = 70.0
 tick_max_distance = 5000.0
 tick_attenuation = 0.3
 
