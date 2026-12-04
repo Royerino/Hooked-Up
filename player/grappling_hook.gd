@@ -8,7 +8,7 @@ signal blocked(point: Vector2, normal: Vector2)
 enum State { IDLE, FLYING, RETRACTING, HOOKED }
 
 const ROPE_MAX_LENGTH: float = 180
-const ROPE_MIN_LENGTH: float = 50
+const ROPE_MIN_LENGTH: float = 45
 const ROPE_VELOCITY: float = 3000
 const ROPE_REEL_SPEED: float = 150
 
