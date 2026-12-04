@@ -4,15 +4,15 @@ class_name Ganchez extends CharacterBody2D
 const SPEED = 300.0
 const AIR_MAX_SPEED = SPEED
 const JUMP_VELOCITY = -425.0
-const SWING_FORCE = 300
-const AIR_CONTROL = 1500
+const SWING_FORCE = 300.0
+const AIR_CONTROL = 2200.0
 const GRAVITY_SCALE = 1.5
 const JUMP_CUT_FACTOR = 0.5
 const ROPE_TOLERANCE = 1.0
-const COYOTE_TIME := 0.1
+const COYOTE_TIME := 0.15
 const FEET_OFFSET := 16.0
-const GROUND_ACCELERATION := 1800
-const GROUND_DECELERATION := 4000
+const GROUND_ACCELERATION := 1800.0
+const GROUND_DECELERATION := 4000.0
 const CAMERA_BASE_OFFSET := Vector2(80, -60)
 const CAMERA_LOOK_FACTOR := 0.1
 const CAMERA_LOOK_MAX := 40.0
@@ -182,7 +182,9 @@ func _handle_horizontal_movement(direction: float, delta: float) -> void:
 	
 	# En el suelo con movimiento.
 	elif direction:
-		velocity.x = move_toward(velocity.x, direction * SPEED, GROUND_ACCELERATION * delta)
+		var speed_change := GROUND_ACCELERATION
+		if direction * velocity.x < 0 : speed_change = GROUND_DECELERATION
+		velocity.x = move_toward(velocity.x, direction * SPEED, speed_change * delta)
 	
 	# En el suelo sin movimiento.
 	elif is_on_floor():
