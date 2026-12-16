@@ -983,3 +983,6 @@ stream = ExtResource("22_vldso")
 
 [node name="Music" parent="." index="4" unique_id=1186976438]
 stream = ExtResource("21_1b6vn")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." index="6" unique_id=2083863015]
+color = Color(0.7058824, 0.7254902, 0.8, 1)

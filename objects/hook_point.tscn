@@ -10,6 +10,17 @@ radius = 22.0
 atlas = ExtResource("1_slkv1")
 region = Rect2(129, 72, 11, 18)
 
+[sub_resource type="Gradient" id="Gradient_ujc7u"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_yytfi"]
+gradient = SubResource("Gradient_ujc7u")
+width = 128
+height = 128
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
 [node name="HookPoint" type="AnimatableBody2D" unique_id=435721103]
 collision_layer = 2
 collision_mask = 0
@@ -21,3 +32,9 @@ shape = SubResource("CircleShape2D_yytfi")
 
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=376092507]
 texture = SubResource("AtlasTexture_6hla8")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=995486001]
+color = Color(1, 0.8392157, 0.5411765, 1)
+energy = 0.65
+texture = SubResource("GradientTexture2D_yytfi")
+texture_scale = 1.5
