@@ -8,11 +8,13 @@ var music_volume := 1.0
 var music_fade := 1.0
 var sfx_volume := 1.0
 var camera_follows_mouse := true
+var fullscreen := true
 
 
 func _ready() -> void:
 	load_settings()
 	apply_volumes()
+	apply_window_mode()
 
 
 func save_settings() -> void:
@@ -21,6 +23,7 @@ func save_settings() -> void:
 	config.set_value("audio", "music", music_volume)
 	config.set_value("audio", "sfx", sfx_volume)
 	config.set_value("camera", "follows_mouse", camera_follows_mouse)
+	config.set_value("video", "fullscreen", fullscreen)
 	
 	config.save(SETTINGS_PATH)
 
@@ -35,6 +38,7 @@ func load_settings() -> void:
 	music_volume = config.get_value("audio", "music", music_volume)
 	sfx_volume = config.get_value("audio", "sfx", sfx_volume)
 	camera_follows_mouse = config.get_value("camera", "follows_mouse", camera_follows_mouse)
+	fullscreen = config.get_value("video", "fullscreen", fullscreen)
 
 
 func apply_volumes() -> void:
@@ -46,6 +50,16 @@ func apply_volumes() -> void:
 		linear_to_db(music_volume * music_fade) + MUSIC_BASE_DB
 	)
 	AudioServer.set_bus_volume_db(sfx_bus_index, linear_to_db(sfx_volume))
+
+
+func apply_window_mode() -> void:
+	var window := get_window()
+	if fullscreen:
+		window.mode = Window.MODE_FULLSCREEN
+	else:
+		window.mode = Window.MODE_WINDOWED
+		window.size = Vector2i(1280, 720)
+		window.move_to_center()
 
 
 func set_music_fade(value: float) -> void:

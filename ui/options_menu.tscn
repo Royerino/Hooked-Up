@@ -155,20 +155,43 @@ layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 16
 
+[node name="HBoxContainer4" type="HBoxContainer" parent="CenterContainer/Frame/PanelContainer/VBoxContainer" unique_id=944401822]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/separation = 12
+
+[node name="Label" type="Label" parent="CenterContainer/Frame/PanelContainer/VBoxContainer/HBoxContainer4" unique_id=2118545301]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_shadow_color = Color(0.0015737793, 0.14923254, 0.48699486, 1)
+theme_override_constants/shadow_offset_x = -1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/shadow_outline_size = 2
+theme_override_font_sizes/font_size = 16
+text = "Pantalla completa"
+horizontal_alignment = 2
+
+[node name="FullscreenCheck" type="CheckButton" parent="CenterContainer/Frame/PanelContainer/VBoxContainer/HBoxContainer4" unique_id=2102021124]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 16
+
 [node name="Spacer2" type="Control" parent="CenterContainer/Frame/PanelContainer/VBoxContainer" unique_id=1478204908]
 custom_minimum_size = Vector2(0, 16)
 layout_mode = 2
 
-[node name="HBoxContainer4" type="HBoxContainer" parent="CenterContainer/Frame/PanelContainer/VBoxContainer" unique_id=516580479]
+[node name="HBoxContainer5" type="HBoxContainer" parent="CenterContainer/Frame/PanelContainer/VBoxContainer" unique_id=516580479]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 8
 
-[node name="BackButton" parent="CenterContainer/Frame/PanelContainer/VBoxContainer/HBoxContainer4" unique_id=1580650568 instance=ExtResource("3_4ja32")]
+[node name="BackButton" parent="CenterContainer/Frame/PanelContainer/VBoxContainer/HBoxContainer5" unique_id=1580650568 instance=ExtResource("3_4ja32")]
 layout_mode = 2
 text = "Volver"
 
 [connection signal="value_changed" from="CenterContainer/Frame/PanelContainer/VBoxContainer/HBoxContainer/MusicSlider" to="." method="_on_music_slider_value_changed"]
 [connection signal="value_changed" from="CenterContainer/Frame/PanelContainer/VBoxContainer/HBoxContainer2/SfxSlider" to="." method="_on_sfx_slider_value_changed"]
 [connection signal="toggled" from="CenterContainer/Frame/PanelContainer/VBoxContainer/HBoxContainer3/CameraCheck" to="." method="_on_camera_check_toggled"]
-[connection signal="pressed" from="CenterContainer/Frame/PanelContainer/VBoxContainer/HBoxContainer4/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="toggled" from="CenterContainer/Frame/PanelContainer/VBoxContainer/HBoxContainer4/FullscreenCheck" to="." method="_on_fullscreen_check_toggled"]
+[connection signal="pressed" from="CenterContainer/Frame/PanelContainer/VBoxContainer/HBoxContainer5/BackButton" to="." method="_on_back_button_pressed"]
