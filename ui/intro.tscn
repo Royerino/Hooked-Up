@@ -1,0 +1,199 @@
+[gd_scene format=3 uid="uid://dv5l0672dh31o"]
+
+[ext_resource type="Texture2D" uid="uid://cpxci6epundfk" path="res://assets/intro/ganchez-idle-spritesheet.png" id="1_1cctr"]
+[ext_resource type="Script" uid="uid://bmq8y2cfuu8r6" path="res://ui/intro.gd" id="1_8k8jw"]
+[ext_resource type="Texture2D" uid="uid://cfduqb37ydjvc" path="res://assets/intro/isabella-idle-spritesheet.png" id="2_8k8jw"]
+[ext_resource type="Texture2D" uid="uid://bq8et3mamc3qa" path="res://assets/ui/inputs/keyboard_escape.png" id="4_skip"]
+[ext_resource type="AudioStream" uid="uid://gyjehep85fpe" path="res://assets/audio/sfx/explosion.ogg" id="5_explo"]
+[ext_resource type="AudioStream" uid="uid://pob8nn3a8q5p" path="res://assets/audio/music/main_menu.ogg" id="6_music"]
+[ext_resource type="AudioStream" uid="uid://bw72mdrn6mbhu" path="res://assets/audio/sfx/text_tick.ogg" id="7_tick"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_scu43"]
+atlas = ExtResource("1_1cctr")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g4cid"]
+atlas = ExtResource("1_1cctr")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j68jg"]
+atlas = ExtResource("1_1cctr")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3sa4d"]
+atlas = ExtResource("1_1cctr")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q4ks3"]
+atlas = ExtResource("1_1cctr")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yytfi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_scu43")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g4cid")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j68jg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3sa4d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q4ks3")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nicl7"]
+atlas = ExtResource("2_8k8jw")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a08nu"]
+atlas = ExtResource("2_8k8jw")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3o6oc"]
+atlas = ExtResource("2_8k8jw")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_etu5m"]
+atlas = ExtResource("2_8k8jw")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1i8no"]
+atlas = ExtResource("2_8k8jw")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jvnar"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nicl7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a08nu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3o6oc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_etu5m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1i8no")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="Intro" type="Control" unique_id=308010955]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8k8jw")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1792152231]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.101960786, 0.12941177, 0.2509804, 1)
+
+[node name="Stage" type="Node2D" parent="." unique_id=2069475183]
+
+[node name="Ganchez" type="AnimatedSprite2D" parent="Stage" unique_id=1152249313]
+position = Vector2(240, 140)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_yytfi")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Isabella" type="AnimatedSprite2D" parent="Stage" unique_id=663178890]
+position = Vector2(400, 140)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_jvnar")
+animation = &"idle"
+autoplay = "idle"
+frame = 2
+flip_h = true
+
+[node name="Text" type="Label" parent="." unique_id=1742769914]
+custom_minimum_size = Vector2(520, 0)
+layout_mode = 0
+offset_left = 60.0
+offset_top = 240.0
+offset_right = 580.0
+offset_bottom = 310.0
+theme_override_colors/font_shadow_color = Color(0, 0.14901961, 0.4862745, 1)
+theme_override_constants/shadow_offset_x = -2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/shadow_outline_size = 4
+horizontal_alignment = 1
+autowrap_mode = 2
+visible_characters_behavior = 1
+
+[node name="SkipHint" type="HBoxContainer" parent="." unique_id=1035026542]
+modulate = Color(1, 1, 1, 0.6)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -92.0
+offset_top = -28.0
+offset_right = -12.0
+offset_bottom = -12.0
+grow_horizontal = 0
+grow_vertical = 0
+alignment = 2
+
+[node name="TextureRect" type="TextureRect" parent="SkipHint" unique_id=234740025]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+texture = ExtResource("4_skip")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="SkipHint" unique_id=454665977]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Saltar"
+vertical_alignment = 1
+
+[node name="Flash" type="ColorRect" parent="." unique_id=44615611]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0)
+
+[node name="ExplosionSound" type="AudioStreamPlayer" parent="." unique_id=1759098753]
+stream = ExtResource("5_explo")
+bus = &"SFX"
+
+[node name="TickSound" type="AudioStreamPlayer" parent="." unique_id=1742051219]
+stream = ExtResource("7_tick")
+volume_db = -10.0
+bus = &"SFX"
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=754518030]
+stream = ExtResource("6_music")
+autoplay = true
+bus = &"Music"

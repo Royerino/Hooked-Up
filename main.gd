@@ -4,11 +4,13 @@ extends Node
 var current_level_index := 0
 var current_level: Node
 var main_menu: Control
+var intro: Control
 var end_menu: Control
 var is_transitioning := false
 
 @export var scenes: Array[PackedScene]
 @export var main_menu_scene: PackedScene
+@export var intro_scene: PackedScene
 @export var end_screen_scene: PackedScene
 
 
@@ -35,6 +37,19 @@ func _show_main_menu() -> void:
 func _on_main_menu_new_game_requested() -> void:
 	_transition(func():
 		main_menu.queue_free()
+		_show_intro()
+	)
+
+
+func _show_intro() -> void:
+	intro = intro_scene.instantiate()
+	add_child(intro)
+	intro.finished.connect(_on_intro_finished)
+
+
+func _on_intro_finished() -> void:
+	_transition(func():
+		intro.queue_free()
 		_load_level()
 	)
 

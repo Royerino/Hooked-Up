@@ -26,6 +26,7 @@ El logo se ha generado con IA (ChatGPT). El personaje, el arma, el cursor, los r
 |---|---|---|---|
 | `checkpoint_activate.ogg` | [Coin Collect](https://freesound.org/people/Qvantor/sounds/878612/) | Qvantor (Freesound) | CC0 |
 | `death.wav` | [Mud Splat](https://freesound.org/people/Breviceps/sounds/445109/) | Breviceps (Freesound) | CC0 |
+| `explosion.ogg` | [Astronomical Explosion](https://freesound.org/people/SamsterBirdies/sounds/760509/) | SamsterBirdies (Freesound) | CC0 |
 | `gate_close.wav` | [Metal Door Slam Heavy Reverb 1](https://freesound.org/people/Sheyvan/sounds/570004/) | Sheyvan (Freesound) | CC0 |
 | `gun_pickup.wav` | [Arming a Sci-Fi Gun](https://freesound.org/people/jackolous/sounds/645778/) | jackolous (Freesound) | CC0 |
 | `hook_attach.ogg` | [Impact Sounds](https://kenney.nl/assets/impact-sounds) | Kenney | CC0 |
@@ -35,6 +36,7 @@ El logo se ha generado con IA (ChatGPT). El personaje, el arma, el cursor, los r
 | `land.ogg` | [Impact Sounds](https://kenney.nl/assets/impact-sounds) | Kenney | CC0 |
 | `pulley_tick.ogg` | [clock-tick-01](https://freesound.org/s/534094/) | pbimal (Freesound) | CC0 |
 | `rope_reel.ogg` | [Fishing reel winding](https://freesound.org/people/1bob/sounds/831928/) | 1bob (Freesound) | CC0 |
+| `text_tick.ogg` | [Interface Sounds](https://kenney.nl/assets/interface-sounds) | Kenney | CC0 |
 | `ui_click.ogg` | [Interface Sounds](https://kenney.nl/assets/interface-sounds) | Kenney | CC0 |
 | `ui_hover.ogg` | [Interface Sounds](https://kenney.nl/assets/interface-sounds) | Kenney | CC0 |
 
