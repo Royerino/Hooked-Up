@@ -2,7 +2,12 @@
 
 [ext_resource type="Script" uid="uid://c62o64w3vkxbp" path="res://player/gun_pickup.gd" id="1_orbym"]
 [ext_resource type="Texture2D" uid="uid://c7xoutsxnuie3" path="res://assets/player/gun.png" id="2_6i183"]
+[ext_resource type="Texture2D" uid="uid://vp8r5s5m8v3b" path="res://assets/textures/light_texture_soft.tres" id="2_elxuc"]
 [ext_resource type="AudioStream" uid="uid://srudyrrf1pll" path="res://assets/audio/sfx/gun_pickup.wav" id="3_6i183"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_yytfi"]
+blend_mode = 1
+light_mode = 1
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yytfi"]
 size = Vector2(32, 40)
@@ -10,6 +15,15 @@ size = Vector2(32, 40)
 [node name="GunPickup" type="Area2D" unique_id=1883500431]
 collision_layer = 0
 script = ExtResource("1_orbym")
+
+[node name="Light" type="PointLight2D" parent="." unique_id=874984735]
+color = Color(0.7490196, 0.8784314, 1, 1)
+texture = ExtResource("2_elxuc")
+
+[node name="Glow" type="Sprite2D" parent="Light" unique_id=1243634531]
+modulate = Color(0.7490196, 0.8784314, 1, 0.29411766)
+material = SubResource("CanvasItemMaterial_yytfi")
+texture = ExtResource("2_elxuc")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=359256746]
 texture = ExtResource("2_6i183")

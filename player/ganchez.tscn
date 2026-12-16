@@ -9,6 +9,8 @@
 [ext_resource type="Texture2D" uid="uid://cjoxxtcrq1k8j" path="res://assets/player/rope.png" id="4_4scst"]
 [ext_resource type="Texture2D" uid="uid://c7xoutsxnuie3" path="res://assets/player/gun.png" id="4_tyywi"]
 [ext_resource type="Script" uid="uid://o70lrluo4mex" path="res://player/grappling_hook.gd" id="5_4scst"]
+[ext_resource type="Texture2D" uid="uid://vp8r5s5m8v3b" path="res://assets/textures/light_texture_soft.tres" id="7_618gx"]
+[ext_resource type="Texture2D" uid="uid://dfbr6s64nf8bo" path="res://assets/textures/light_cone.png" id="8_pvdje"]
 [ext_resource type="PackedScene" uid="uid://ckkle6jgrgkay" path="res://player/crosshair.tscn" id="9_ti8mf"]
 [ext_resource type="Texture2D" uid="uid://bei50cn37ecaq" path="res://assets/ui/crosshair/crosshair-121.svg" id="10_56q7g"]
 [ext_resource type="AudioStream" uid="uid://b6ob2aq5at5ov" path="res://assets/audio/sfx/hook_block.ogg" id="11_dxaja"]
@@ -182,6 +184,19 @@ gizmo_extents = 1.0
 [node name="RayCast2D" type="RayCast2D" parent="WeaponPivot/Muzzle" unique_id=210472564]
 target_position = Vector2(200, 0)
 collision_mask = 3
+
+[node name="Light" type="PointLight2D" parent="WeaponPivot" unique_id=1608680922]
+color = Color(0.7490196, 0.8784314, 1, 1)
+energy = 0.3
+texture = ExtResource("7_618gx")
+
+[node name="Flashlight" type="PointLight2D" parent="WeaponPivot" unique_id=541440796]
+position = Vector2(16, 0)
+color = Color(0.7490196, 0.8784314, 1, 1)
+energy = 0.3
+texture = ExtResource("8_pvdje")
+offset = Vector2(120, 0)
+texture_scale = 0.25
 
 [node name="GrapplingHook" type="Node2D" parent="." unique_id=765887971 node_paths=PackedStringArray("muzzle", "character")]
 top_level = true

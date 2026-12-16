@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dp7ma63exskon" path="res://assets/tilesets/Pixel platformer industrial/tilemap_packed.png" id="1_slkv1"]
 [ext_resource type="Script" uid="uid://didnartokjq3a" path="res://objects/hook_point.gd" id="1_ujc7u"]
+[ext_resource type="Texture2D" uid="uid://bao22n06hnkdy" path="res://assets/textures/light_texture.tres" id="3_xkrsc"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_yytfi"]
 radius = 22.0
@@ -9,17 +10,6 @@ radius = 22.0
 [sub_resource type="AtlasTexture" id="AtlasTexture_6hla8"]
 atlas = ExtResource("1_slkv1")
 region = Rect2(129, 72, 11, 18)
-
-[sub_resource type="Gradient" id="Gradient_ujc7u"]
-colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_yytfi"]
-gradient = SubResource("Gradient_ujc7u")
-width = 128
-height = 128
-fill = 1
-fill_from = Vector2(0.5, 0.5)
-fill_to = Vector2(1, 0.5)
 
 [node name="HookPoint" type="AnimatableBody2D" unique_id=435721103]
 collision_layer = 2
@@ -35,6 +25,6 @@ texture = SubResource("AtlasTexture_6hla8")
 
 [node name="PointLight2D" type="PointLight2D" parent="." unique_id=995486001]
 color = Color(1, 0.8392157, 0.5411765, 1)
-energy = 0.65
-texture = SubResource("GradientTexture2D_yytfi")
+energy = 0.4
+texture = ExtResource("3_xkrsc")
 texture_scale = 1.5
