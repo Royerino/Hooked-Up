@@ -77,4 +77,20 @@ color_ramp = SubResource("Gradient_yytfi")
 stream = ExtResource("4_tctsx")
 bus = &"SFX"
 
+[node name="Message" type="Label" parent="." unique_id=482916754]
+visible = false
+z_index = 10
+offset_left = -40.0
+offset_top = -48.0
+offset_right = 40.0
+offset_bottom = -32.0
+pivot_offset = Vector2(40, 8)
+theme_override_colors/font_shadow_color = Color(0, 0.14901961, 0.4862745, 1)
+theme_override_constants/shadow_offset_x = -1
+theme_override_constants/shadow_outline_size = 2
+theme_override_font_sizes/font_size = 10
+text = "¡Checkpoint!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
