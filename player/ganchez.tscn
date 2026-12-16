@@ -20,6 +20,7 @@
 [ext_resource type="AudioStream" uid="uid://ci2tg78gvlksf" path="res://assets/audio/sfx/jump.wav" id="16_dxaja"]
 [ext_resource type="AudioStream" uid="uid://cmlwktrayux4o" path="res://assets/audio/sfx/land.ogg" id="17_a7ab3"]
 [ext_resource type="AudioStream" uid="uid://ddliuseuugrnv" path="res://assets/audio/sfx/rope_reel.ogg" id="18_mg0pw"]
+[ext_resource type="PackedScene" path="res://player/speech_label.tscn" id="19_speech"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mfogd"]
 atlas = ExtResource("2_mfogd")
@@ -288,6 +289,8 @@ initial_velocity_max = 40.0
 scale_amount_max = 2.0
 color = Color(0.62967473, 0.62967473, 0.6296747, 1)
 color_ramp = SubResource("Gradient_yytfi")
+
+[node name="SpeechLabel" parent="." instance=ExtResource("19_speech")]
 
 [connection signal="hooked" from="GrapplingHook" to="." method="_on_grappling_hook_hooked"]
 [connection signal="released" from="GrapplingHook" to="." method="_on_grappling_hook_released"]

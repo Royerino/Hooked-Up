@@ -39,6 +39,7 @@ var coyote_timer := 0.0
 @onready var land_sound: AudioStreamPlayer = $LandSound
 @onready var reel_sound: AudioStreamPlayer = $ReelSound
 @onready var dust_particles: CPUParticles2D = $DustParticles
+@onready var speech_label: SpeechLabel = $SpeechLabel
 
 
 func _ready() -> void:
@@ -144,6 +145,10 @@ func set_has_gun(value: bool) -> void:
 	has_gun = value
 	weapon_pivot.visible = value
 	crosshair.visible = value
+
+
+func say(lines: Array[String], delay := 0.0) -> void:
+	speech_label.say(lines, delay)
 
 
 # Gira el personaje a izquierda o derecha en base a la posición del ratón.

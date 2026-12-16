@@ -5,10 +5,13 @@ signal finished
 signal main_menu_requested
 
 const RESPAWN_TIME := 0.6
+const START_LINES_DELAY := 1.0
 
 var is_finished := false
 var is_respawning := false
 var play_zone_rect: Rect2
+
+@export var start_lines: Array[String]
 
 @onready var player: CharacterBody2D = $PlayZone/Ganchez
 @onready var respawn_point: Marker2D = $PlayZone/Respawn
@@ -25,6 +28,8 @@ func _ready() -> void:
 	var size: Vector2 = shape.size * zone_shape.global_scale
 	play_zone_rect = Rect2(zone_shape.global_position - size / 2.0, size)
 	player.set_camera_limits(play_zone_rect)
+	if not start_lines.is_empty():
+		player.say(start_lines, START_LINES_DELAY)
 
 
 func _unhandled_input(event: InputEvent) -> void:

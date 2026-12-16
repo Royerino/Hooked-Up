@@ -1,6 +1,12 @@
 class_name GunPickup extends Area2D
 
 
+const PICKUP_LINES: Array[String] = [
+	"¡Anda, mi primer invento! ¡La pistola gancho!",
+	"Sabía que tirarla a la basura era buena idea.",
+]
+const PICKUP_LINES_DELAY := 0.4
+
 var time := 0.0
 
 @onready var gun_sprite: Sprite2D = $Sprite2D
@@ -24,6 +30,7 @@ func _process(delta: float) -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if body is Ganchez:
 		body.set_has_gun(true)
+		body.say(PICKUP_LINES, PICKUP_LINES_DELAY)
 		gun_sprite.visible = false
 		light.visible = false
 		set_deferred("monitoring", false)
