@@ -14,21 +14,25 @@ El juego está hecho con [Godot 4.7](https://godotengine.org/), utilizando GDScr
 
 _Hooked Up_ es mi Trabajo de Fin de Grado en la [Universitat Oberta de Catalunya (UOC)](https://www.uoc.edu/). Soy Yerai Rodríguez Gonzalez, desarrollador de _software_ y un gran amante de los videojuegos. Después de una vida entera al otro lado de la pantalla, ha llegado la hora de cruzarla y cumplir un sueño: diseñar y desarrollar mi propio videojuego.
 
-## Estado actual: Gold Master (v1.0.0)
+## Estado actual: versión final (v1.1.0)
 
-La versión 1.0.0 es una demo de un único nivel, con las mecánicas definitivas y pensada para jugarse sin explicaciones previas. Incluye:
+La versión 1.1.0 es una demo de un único nivel, con las mecánicas definitivas y pensada para jugarse sin explicaciones previas. Incluye:
 
+- Una intro que presenta la historia y comentarios del Dr. Gánchez durante el nivel.
 - Un nivel completo que enseña cada mecánica paso a paso, con carteles de controles integrados en el escenario, y termina en una carrera contrarreloj.
 - Balanceo entre ganchos, cuerda regulable (recoger y soltar) y salto con un pequeño margen de tolerancia al caer de un borde.
 - Poleas que abren compuertas mientras estás colgado de ellas y las cierran poco a poco al soltarte.
 - Plataformas y ganchos en movimiento.
-- Checkpoints en forma de bandera y vuelta rápida a la última bandera.
+- Checkpoints en forma de bandera, con un mensaje al activarlos, y vuelta rápida a la última bandera.
+- Iluminación que ayuda a localizar los ganchos, con una linterna en la pistola.
 - Música original, efectos de sonido y partículas.
-- Menú principal, menú de pausa, opciones (volumen de música y efectos, cámara que sigue al ratón) y pantalla final.
+- Menú principal, menú de pausa, opciones (volumen de música y efectos, cámara que sigue al ratón, pantalla completa) y pantalla final.
 
-Respecto a la [alpha (v0.2.0)](../../releases/tag/v0.2.0), esta versión incorpora los cambios del último playtest: un control más preciso en el suelo y en el aire, más margen para saltar desde los bordes y para acertar a los ganchos, el gancho apuntado se ilumina, más tiempo en las compuertas, un primer tramo más suave, plataformas que se reinician al reaparecer y la corrección de varios errores del gancho y las compuertas.
+Respecto a la [Gold Master (v1.0.0)](../../releases/tag/v1.0.0), esta versión mejora la presentación: la intro, los comentarios del Dr. Gánchez, la iluminación, el mensaje de los checkpoints y la opción de pantalla completa. Las mecánicas y el diseño del nivel no cambian.
 
-La historia aún no está en el juego: queda como línea futura.
+La Gold Master incorporó, respecto a la [alpha (v0.2.0)](../../releases/tag/v0.2.0), los cambios del último playtest: un control más preciso en el suelo y en el aire, más margen para saltar desde los bordes y para acertar a los ganchos, el gancho apuntado se ilumina, más tiempo en las compuertas, un primer tramo más suave, plataformas que se reinician al reaparecer y la corrección de varios errores del gancho y las compuertas.
+
+El desenlace de la historia aún no está en el juego: queda como línea futura.
 
 La primera versión, el [prototipo 1 (v0.1.0)](../../releases/tag/v0.1.0), servía para evaluar si balancearse con el gancho resultaba divertido.
 
@@ -47,12 +51,12 @@ El juego se juega con teclado y ratón (no hay soporte de mando).
 | Gancho | Botón izquierdo del ratón (mantener pulsado para seguir enganchado) |
 | Recoger / soltar cuerda | W / S (estando enganchado) |
 | Volver a la última bandera | R |
-| Pausa | Esc |
+| Pausa (o saltar la intro) | Esc |
 
 El gancho se consigue poco después de empezar el nivel. Se lanza hacia donde apunta el ratón, tiene un alcance limitado y solo se engancha a los ganchos del escenario. La mirilla cambia de aspecto para indicar si el objetivo se puede enganchar, y el gancho al que apuntas se ilumina.
 
 ## Créditos
 
-El juego está hecho con [Godot Engine](https://godotengine.org/license) (licencia MIT). El personaje y el arma son de diseño propio. El logo y la música se han generado con IA (ChatGPT y Suno, respectivamente).
+El juego está hecho con [Godot Engine](https://godotengine.org/license) (licencia MIT). Los personajes y el arma son de diseño propio. El logo y la música se han generado con IA (ChatGPT y Suno, respectivamente).
 
 La lista completa de recursos de terceros (arte, efectos de sonido y música), con sus autores y licencias, está en [CREDITS.md](CREDITS.md).
